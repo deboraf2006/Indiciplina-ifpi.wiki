@@ -32,9 +32,15 @@ Ser de fácil uso, e rápida gerencia; Estar disponivel apenas aos responsáveis
 # 5. Recursos do produto
 
 
+
 # 6. Restrições 
 ## 6.1 Restrições do design
+--> Design limpo, intuitivo, claro nas informações.
+--> Deve ser acessivel em dispositivos moveis (Notebooks e Celulares)
 
 ## 6.2 Restrições de segurança
+--> Deve ser acessado por login e senha, com diferentes tipos de permissão(Professor , gestor e responsavel).
+--> Registro de local de onde o sistema esta sendo acessado , e qual tipo de dispositivo.
+
 
 
