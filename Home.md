@@ -6,30 +6,35 @@ Delimitar as caracteristicas do projeto.Descrever do que se trata . Deixando cla
 
 # 2. Problema
 --> Problemas com  quantidade de advertencias em relação ao aluno no sistema.
---> Demora no processo de aviso dos responsáveis (pais e setor academico) ate a realização da reunião.
+--> Demora e muita burocrácia no processo de aviso dos responsáveis (pais e setor academico) ate a realização da reunião.
 --> Garantia de que os responsáveis receberam o aviso de advertencia do aluno.
 
 ## 2.1 Instrução do problema
 |     |     |
 |---|---|
-|**O problema é**| Descrição do problema: Ausencia de garantia no aviso do responsável usencia de garantia no que diz respeito a notificação de advertencia do aluno|
-|**O que afeta** |descrever oque afeta, quem afeta: Coordenação ,professores.|
-|**O impacto do problema é** | confusão , desentendimento, bagunça|
-|**Uma solução seria** | Descreva a sua solução: Automatizar a quantidade de advertencias no cadastro do Aluno(a).,
-## 2.2  Problemas a serem resolvidos
+|**O problema é**| Ausencia de garantia no aviso do responsável no que diz respeito a notificação de advertencia do aluno|
+|**O que afeta** | Coordenação,equipe pedagógica ,professores.|
+|**O impacto do problema é** |Atraso para resolver as ocorrencias, falta de informação da parte dos responsáveis pelo aluno confusão , desentendimento.|
+|**Uma solução seria** |Automatizar a quantidade de advertencias no cadastro do Aluno(a); Criação de um sistema automatizado que mandasse mensagem de forma automatica aos responsáveis sobre a tal advertencia, ou o caso de convocação ate a escola;
+## 2.2  Problemas a serem resolvidos.
+Sistema de aviso automatico para a quantidade de advertencias.
+Fazer a implementação de um de um sistema automatizado para não haver demora no processo de aviso ,ou convocação dos responsaveis ate a escola.
 
 
 # 3. Descrição da parte interessada e do Usuário
-Stakehoudles(Professores,
+Stakehoudles : Professores, Gestão academica,Pais.
 
-# 4. Visão geral do produto
-## 4.1 Perspectiva do produto
+# 4. Visão geral do produto.
+## 4.1 Perspectiva do produto.
+Ser de fácil uso, e rápida gerencia; Estar disponivel apenas aos responsáveis e gestão academica.
 
-## 4.2 Resumo dos recursos
+## 4.2 Resumo dos recursos.
 # 5. Recursos do produto
+
 
 # 6. Restrições 
 ## 6.1 Restrições do design
 
 ## 6.2 Restrições de segurança
+
 
