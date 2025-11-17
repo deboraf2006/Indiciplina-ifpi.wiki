@@ -22,8 +22,14 @@ Implementação de aviso automatico para a quantidade de advertencias.
 Implementação de um sistema automatizado garantindo que o  aviso chegue ate os responsáveis,sem demora e burocracia.
 
 
-# 3. Descrição da parte interessada e do Usuário
-Stakehoudles : Professores: (Ajudaria no processo de registro das ocorrencias); Gestão academica(Teriam mais autonomia sobre os processos);Pais(Teriam conhecimento do que de fato acontece com o filho).
+# 3. Descrição da parte interessada e do Usuário.-> **Stakeholdles**
+
+|       |       |
+|---|---|
+|**Nome**|**Descrição**|
+|Professores:| Fariam os registros das ocorrencias em poucos cliques|
+|Coordenação:|Teria mais autonomia e conhecimento sobre todos os processos.|
+|Pais:|Teriam conhecimento sobre as advertencias do filho.|
 
 # 4. Visão geral do produto.
 ## 4.1 Perspectiva do produto.
@@ -66,5 +72,10 @@ Interface simples
 --> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , gestores e responsáveis).
 --> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
-
-
+# 7.Casos de uso 
+##7.1 Diagrama de Casos de Uso
+##7.2 Fluxo de Casos de Uso
+# 8. Restrições
+##8.1 Restrições de Design
+##8.2 Restrições de Segurança
+##8.3 Restrições de Metodologia (Processos e Ferramentas)
