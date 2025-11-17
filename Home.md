@@ -1,35 +1,59 @@
 # 1.Escopo do projeto
-Delimitar as caracteristicas do projeto.Descrever do que se trata . Deixando claro o contexto abordado.
+**Delimitar as caracteristicas do projeto.Descrever do que se trata . Deixando claro o contexto abordado.**
 
-É necessaria uma solução no que diz respeito a quantidade de adivertencias do aluno no sistema para o professor.A necessidade de garantia e agilização da notificação aos pais e responsáveis do aluno sobre a sua advertencia e punição, e a convocação dos responsaveis(no caso do aluno ter -18) ate a escola para ouvidoria das partes envolvidas e do setor pedagógico.
-
-
+O projeto visa uma atualização do suap, com o desenvolvimento de um sisteme automatizado para registro das advertencias, garantindo a comunicação e transparencia entre professores , gestores e responsáveis.Com foco na necessidade de garantia e agilização da notificação aos pais e responsáveis do aluno sobre a sua advertencia e punição; ou em casos mais graves a convocação dos responsáveis (caso o aluno tenha -18) ate a escola para ouvidoria das partes envolvidas e do setor pedagógico.
+ O sistema deverá permitir notificações imediatas ,com confirmação de leitura e melhorias em todo o processo que diz respeito as advertencias. Respeitando os diferentes perfis de acesso.
 # 2. Problema
 --> Problemas com  quantidade de advertencias em relação ao aluno no sistema.
+
 --> Demora e muita burocrácia no processo de aviso dos responsáveis (pais e setor academico) ate a realização da reunião.
+
 --> Garantia de que os responsáveis receberam o aviso de advertencia do aluno.
 
 ## 2.1 Instrução do problema
 |     |     |
 |---|---|
-|**O problema é**| Ausencia de garantia no aviso do responsável no que diz respeito a notificação de advertencia do aluno|
-|**O que afeta** | Coordenação,equipe pedagógica ,professores.|
-|**O impacto do problema é** |Atraso para resolver as ocorrencias, falta de informação da parte dos responsáveis pelo aluno confusão , desentendimento.|
-|**Uma solução seria** |Automatizar a quantidade de advertencias no cadastro do Aluno(a); Criação de um sistema automatizado que mandasse mensagem de forma automatica aos responsáveis sobre a tal advertencia, ou o caso de convocação ate a escola;
+|**O problema é**| Ausencia de garantia no aviso do responsável no que diz respeito a notificação de advertencia do aluno; Demora no processo de aviso das partes responsáveis.
+|**Quem afeta** | Coordenação,equipe pedagógica ,professores.|
+|**O impacto do problema é** |Atraso para resolver as ocorrencias; desconhecimento das informações da parte responsável pelo aluno; confusão ; desentendimento.|
+|**Uma solução seria** |Automatizar a quantidade de advertencias no cadastro do Aluno(a); Criação de um sistema automatizado que mande mensagem de forma automatica aos responsáveis sobre a tal advertencia, ou o caso de convocação ate a escola;
 ## 2.2  Problemas a serem resolvidos.
-Sistema de aviso automatico para a quantidade de advertencias.
-Fazer a implementação de um de um sistema automatizado para não haver demora no processo de aviso ,ou convocação dos responsaveis ate a escola.
+Implementação de aviso automatico para a quantidade de advertencias.
+Implementação de um sistema automatizado garantindo que o  aviso chegue ate os responsáveis,sem demora e burocracia.
 
 
 # 3. Descrição da parte interessada e do Usuário
-Stakehoudles : Professores, Gestão academica,Pais.
+Stakehoudles : Professores: (Ajudaria no processo de registro das ocorrencias); Gestão academica(Teriam mais autonomia sobre os processos);Pais(Teriam conhecimento do que de fato acontece com o filho).
 
 # 4. Visão geral do produto.
 ## 4.1 Perspectiva do produto.
-Ser de fácil uso, e rápida gerencia; Estar disponivel apenas aos responsáveis e gestão academica.
+Ser de fácil uso, e rápida gerencia; 
+Estar disponível apenas aos responsáveis, professores e gestão academica;
+Promover a proximidade dos responveis a escola , sabendo oque de fato acontece com o discente;
+Ajudar os professores no processo de notificação de ocorrencias;
 
 ## 4.2 Resumo dos recursos.
-# 5. Recursos do produto
+Registro automatizado de advertencias
+Notificação instantanea
+Gerenciamento de relatorios
+Confirmação de leitura
+Interface simples
+# 5. Recursos do produto.
+|       |        |
+|---|---|
+|**Requisitos**| **Descrição**|
+|**Registro de ocorrencias:**|Padronizada, conectando a ocorrencia direto aos dados do aluno(turma,professor,motivo,data). O sistema deve permitir que o registro seja fácil e rápido.|
+|**Notificar ocorrencia:**|Notificação instantanea para os responsáveis assim que a advertencia é registrada;|Convocação automática dos responsáveis em casos críticos: excesso de advertências ou punições mais graves.
+
+
+
+|     |      |
+|---|---|
+|**Parte interessada**|**Descrição**|
+|**Professores:**| Teriam ajuda no gerenciamento das ocorrencias e garantia de que os responsáveis estão cientes das advertencias.
+|**Gestores:**| Arbitrio, autonomia total e conhecimento  dos processos registrados. Gerencia do histórico do aluno em relação as advertencias ->(Funcionalidade restrita).
+|**Responsáveis:**|Conhecimento e proximidade ao comportamento do aluno .Confirmação de leitura da notificação (responsável precisa confirmar recebimento).
+
 
 
 
@@ -39,8 +63,8 @@ Ser de fácil uso, e rápida gerencia; Estar disponivel apenas aos responsáveis
 --> Deve ser acessivel em dispositivos moveis (Notebooks e Celulares)
 
 ## 6.2 Restrições de segurança
---> Deve ser acessado por login e senha, com diferentes tipos de permissão(Professor , gestor e responsavel).
---> Registro de local de onde o sistema esta sendo acessado , e qual tipo de dispositivo.
+--> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , gestores e responsáveis).
+--> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
 
 
