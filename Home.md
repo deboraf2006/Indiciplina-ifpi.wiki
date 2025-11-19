@@ -8,7 +8,7 @@ O projeto visa uma atualização do suap, com o desenvolvimento de um sisteme au
 
 --> Demora e muita burocrácia no processo de aviso dos responsáveis (pais e setor academico) ate a realização da reunião.
 
---> Garantia de que os responsáveis receberam o aviso de advertencia do aluno.
+--> Ausencia de uma garantia que os responsáveis receberam o aviso de advertencia do aluno.
 
 ## 2.1 Instrução do problema
 |     |     |
@@ -44,7 +44,7 @@ Notificação instantanea
 Gerenciamento de relatorios
 Confirmação de leitura
 Interface simples
-# 5. Recursos do produto.
+# 5. Recursos do produto.--> FUNCIONALIDADES.
 |       |        |
 |---|---|
 |**Requisitos**| **Descrição**|
@@ -72,10 +72,11 @@ Interface simples
 --> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , gestores e responsáveis).
 --> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
+##6.3 Restrições de metodologia(Processos e ferramentas).
+A metologia deve seguir restrições como:controle de acesso por perfis, padronização,segurança,rastrabilidade e seguir corretamento o regulamento da instituição
+
 # 7.Casos de uso 
 ##7.1 Diagrama de Casos de Uso
 ##7.2 Fluxo de Casos de Uso
-# 8. Restrições
-##8.1 Restrições de Design
-##8.2 Restrições de Segurança
-##8.3 Restrições de Metodologia (Processos e Ferramentas)
+
+
