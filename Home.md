@@ -73,11 +73,23 @@ Interface simples e intuitiva.
 --> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , gestores e responsáveis).
 --> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
-##6.3 Restrições de metodologia(Processos e ferramentas).
+## 6.3 Restrições de metodologia(Processos e ferramentas).
 A metologia deve seguir restrições como:controle de acesso por perfis, padronização,segurança,rastrabilidade e seguir corretamento o regulamento da instituição
 
 # 7.Casos de uso 
-##7.1 Diagrama de Casos de Uso
-##7.2 Fluxo de Casos de Uso
+## 7.1 Diagrama de Casos de Uso
+https://drive.google.com/open?id=1we34Z6hW79Qz29bTjU1SZWcIZipQYkW-&usp=drive_copy
+## 7.2 Fluxo de Casos de Uso
+Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de Ensino e Discente ou Responsável.
+Casos de Uso: Registrar ocorrência de indisciplina, preencher formulário, acompanhar andamento do processo, advertir o discente, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
 
+## 7.3 Descrição do fluxo
+O professor registra a ocorrência e esta é encaminhada ao coordenador do curso no qual o discente está matriculado.
+O coordenador do curso preenche o formulário digital referente à ocorrência e este é encaminhado para a equipe pedagógica.
+O coordenador do curso então acompanha o andamento do processo.
+A equipe pedagógica adverte o discente e uma mensagem automática é disparada pelo sistema por meio do WhatsApp para o responsável do discente, caso seja menor de idade.
+A equipe pedagógica então acompanha os processos ativos.
+A ocorrência é levada à diretoria de ensino, que faz a inferência da medida a ser aplicada usando como critério a gravidade da infração e o histórico de infrações do discente, o que inclui o controle de reincidências.
+A direção de ensino mantém as advertências.
+O discente ou seus responsáveis podem visualizar o histórico de infrações e visualizar processos nos quais um discente está envolvido.
 
