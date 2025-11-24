@@ -23,15 +23,25 @@ Implementação de um sistema automatizado garantindo que o  aviso chegue ate os
 sem demora e burocracia.
 
 
-# 3. Descrição da parte interessada e do Usuário.-> **Stakeholdles**
-
-|       |       |
+# 3. Descrição da parte interessada e do Usuário.
+## 3.1 Partes interessadas
+|       |       |      |
+|---|---|---|
+|**Nome**|**Descrição**|**Função**|
+|**Equipe de desenvolvimento**| Alunos do Módulo II de Análise e desenvolvimento de sistemas|Modelar o sistema para seu desenvolvimento .
+|**Supervisor**|Professor da disciplina de Análise e projeto de sistemas (Mike).|Orientar a equipe desenvolvedora.
+|**Setor pedagógica**|Equipe responsável pela aplicação das medidas disciplinares| Fornece informações a respeito das medidas disciplinares.
+|**Direção geral**|Diretora geral do campus(Samara)|Fornece informações para a continuidade do projeto|
+|**Responsáveis**|Teriam acesso direto as advertencias dos discentes.|Visualizariam as notificações enviadas e marcam como lidas.
+|**Usuarios**|Professores, equipe pedagógica,direção de ensino, direção geral, responsáveis pelo discencente.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
+## 3.2 Usuários
+|     |     |
 |---|---|
-|**Nome**|**Descrição**|
-|Professores:| Fariam os registros das ocorrencias em poucos cliques|
-|Coordenação:|Teria mais autonomia e conhecimento sobre todos os processos.Conseguiriam ter acesso a todos os tipos de punições de forma simples a rápida|
-|Pais:|Teriam conhecimento direto sobre as advertencias do filho.|
-
+|**Usuário**|**Descrição**|
+|**Professor**| Registra as ocorrências em poucos cliques, que será enviada  aos demais servidores para dar andamento ao processo.|
+|**Coodenador do curso**| Avalia ocorrência (pode dar advertencia oral).Encaminha ocorrencia a equipe pedagogica, acompanha o processo|
+|**Equipe pedagógica**| Recebe ocorrencia , tomando conhecimento e envia para a diretoria de ensino|
+|**Diretoria de ensino**| Recebe ocorrencia e aplica a devida punição (Pode aplicar qualquer tipo de punição)|
 # 4. Visão geral do produto.
 ## 4.1 Perspectiva do produto.
 Ser de fácil uso, e rápida gerencia; 
@@ -40,11 +50,11 @@ Promover a proximidade dos responsáveis a escola , sabendo oque de fato acontec
 Ajudar os professores no processo de notificação de ocorrencias;
 
 ## 4.2 Resumo dos recursos.
-Registro automatizado de advertencias
-Notificação instantânea
-Gerenciamento de relatorios
-Confirmação de leitura.
-Interface simples e intuitiva.
+|    |     |
+|---|---|
+|**Benefícios para os usuários**|**Recuros de suporte**|
+Registro de advertencias em poucos cliques.Notificação instantânea aos responsaveis.Gerenciamento de relatorios.Confirmação de leitura. Interface simples e intuitiva.| Reduz o tempo e burocracia dos procedimentos manuais, fazendo os processos serem mais rápidos  e eficientes.|
+
 # 5. Recursos do produto.--> FUNCIONALIDADES.
 |       |        |
 |---|---|
@@ -64,32 +74,31 @@ Interface simples e intuitiva.
 
 
 
-# 6. Restrições 
-## 6.1 Restrições do design
---> Design limpo, intuitivo, claro nas informações.
---> Deve ser acessivel em dispositivos moveis (Notebooks e Celulares)
 
-## 6.2 Restrições de segurança
---> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , gestores e responsáveis).
---> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
-## 6.3 Restrições de metodologia(Processos e ferramentas).
-A metologia deve seguir restrições como:controle de acesso por perfis, padronização,segurança,rastrabilidade e seguir corretamento o regulamento da instituição
-
-# 7.Casos de uso 
-## 7.1 Diagrama de Casos de Uso
+# 6.Casos de uso 
+## 6.1 Diagrama de Casos de Uso
 https://drive.google.com/open?id=1we34Z6hW79Qz29bTjU1SZWcIZipQYkW-&usp=drive_copy
-## 7.2 Fluxo de Casos de Uso
-Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de Ensino e Discente ou Responsável.
-Casos de Uso: Registrar ocorrência de indisciplina, preencher formulário, acompanhar andamento do processo, advertir o discente, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
+## 6.2 Fluxo de Casos de Uso
+Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de Ensino e Responsável.
+Casos de Uso: Registrar ocorrência de indisciplina, Validar ocorrencia, acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
 
-## 7.3 Descrição do fluxo
+## 6.3 Descrição do fluxo
 O professor registra a ocorrência e esta é encaminhada ao coordenador do curso no qual o discente está matriculado.
-O coordenador do curso preenche o formulário digital referente à ocorrência e este é encaminhado para a equipe pedagógica.
-O coordenador do curso então acompanha o andamento do processo.
+O coordenador do curso valida a ocorrência e este é encaminhado para a equipe pedagógica. O coordenador acompanha o andamento do processo.
 A equipe pedagógica adverte o discente e uma mensagem automática é disparada pelo sistema por meio do WhatsApp para o responsável do discente, caso seja menor de idade.
 A equipe pedagógica então acompanha os processos ativos.
 A ocorrência é levada à diretoria de ensino, que faz a inferência da medida a ser aplicada usando como critério a gravidade da infração e o histórico de infrações do discente, o que inclui o controle de reincidências.
 A direção de ensino mantém as advertências.
 O discente ou seus responsáveis podem visualizar o histórico de infrações e visualizar processos nos quais um discente está envolvido.
+# 7. Restrições 
+## 7.1 Restrições do design
+--> Design limpo, intuitivo, claro nas informações.
+--> Deve ser acessível em dispositivos moveis (Notebooks e Celulares)
 
+## 7.2 Restrições de segurança
+--> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , gestores e responsáveis).
+--> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
+
+## 7.3 Restrições de metodologia(Processos e ferramentas).
+A metologia deve seguir restrições como:controle de acesso por perfis, padronização,segurança,rastrabilidade e seguir corretamento o regulamento da instituição
