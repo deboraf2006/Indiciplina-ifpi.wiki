@@ -68,7 +68,7 @@ Registro de advertencias em poucos cliques.Notificação instantânea aos respon
 |---|---|
 |**Parte interessada**|**Descrição**|
 |**Professores:**| Teriam ajuda no gerenciamento das ocorrencias e garantia de que os responsáveis estão cientes das advertencias.
-|**Gestores:**| Arbitrio, autonomia total e conhecimento  dos processos registrados. Gerencia do histórico do aluno em relação as advertencias ->(Funcionalidade restrita).
+|**Coordenador**| Arbitrio, autonomia total e conhecimento  dos processos registrados. Gerencia do histórico do aluno em relação as advertencias ->(Funcionalidade restrita).
 |**Responsáveis:**|Conhecimento e proximidade ao comportamento do aluno .Confirmação de leitura da notificação (responsável precisa confirmar recebimento).
 
 
@@ -101,4 +101,4 @@ O discente ou seus responsáveis podem visualizar o histórico de infrações e 
 --> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
 ## 7.3 Restrições de metodologia(Processos e ferramentas).
-A metologia deve seguir restrições como:controle de acesso por perfis, padronização,segurança,rastrabilidade e seguir corretamento o regulamento da instituição
+A metologia deve seguir restrições como:controle de acesso por perfis, padronização, segurança, rastreabilidade e seguir corretamente o regulamento da instituição.
