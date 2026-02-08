@@ -14,8 +14,8 @@ O projeto visa uma atualização do suap, com o desenvolvimento de um sisteme au
 |     |     |
 |---|---|
 |**O problema é**| Ausencia de garantia no aviso do responsável no que diz respeito a notificação de advertencia do aluno; Demora no processo de aviso das partes responsáveis.
-|**Quem afeta** | Coordenação,equipe pedagógica ,professores.|
-|**O impacto do problema é** |Atraso para resolver as ocorrencias; desconhecimento das informações da parte responsável pelo aluno; confusão ; desentendimento.|
+|**Quem afeta** | Coordenação,equipe escolar ,professores.|
+|**O impacto do problema é** |Atraso para resolver as ocorrências; desconhecimento das informações da parte responsável pelo aluno; confusão ; desentendimento.|
 |**Uma solução seria** |Automatizar a quantidade de advertencias no cadastro do Aluno(a); Criação de um sistema automatizado que mande mensagem de forma automatica aos responsáveis sobre a tal advertencia, ou o caso de convocação ate a escola;
 ## 2.2  Problemas a serem resolvidos.
 Implementação de aviso automatico para a quantidade de advertencias.
