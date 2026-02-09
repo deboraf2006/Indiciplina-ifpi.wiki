@@ -84,13 +84,13 @@ Registro de advertencias em poucos cliques.Notificação instantânea aos respon
 ## 6.1 Diagrama de Casos de Uso
 https://drive.google.com/open?id=1we34Z6hW79Qz29bTjU1SZWcIZipQYkW-&usp=drive_copy
 ## 6.2 Fluxo de Casos de Uso
-Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Aluno e Responsável.
-Casos de Uso: Registrar ocorrência de indisciplina, Validar ocorrencia, acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
+Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de ensino, Aluno e Responsável.
+Casos de Uso: Registrar ocorrência de indisciplina, Validar ocorrencia , acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
 
 ## 6.3 Descrição do fluxo
 O professor registra a ocorrência e esta é encaminhada ao coordenador do curso no qual o discente está matriculado, ao responsável ao discente e a equipe escolar.
 O coordenador do curso valida a ocorrência que chega a equipe pedagógica. O coordenador acompanha o andamento do processo.
-A equipe pedagógica adverte o discente e uma mensagem automática é disparada pelo sistema por meio do WhatsApp para o responsável do discente, caso seja menor de idade.
+O sistema informa o discente e uma mensagem automática é disparada pelo sistema por meio do WhatsApp para o responsável do discente, caso seja menor de idade.
 A equipe pedagógica então acompanha os processos ativos.
 A ocorrência chega a diretoria de ensino, que faz a inferência da medida a ser aplicada usando como critério a gravidade da infração e o histórico de infrações do discente, o que inclui o controle de reincidências.
 A direção de ensino mantém as advertências.
