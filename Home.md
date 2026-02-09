@@ -1,22 +1,22 @@
 # 1.Escopo do projeto
 **Delimitar as caracteristicas do projeto.Descrever do que se trata . Deixando claro o contexto abordado.**
 
-O projeto visa uma atualização do suap, com o desenvolvimento de um sisteme automatizado para registro das advertencias, garantindo a comunicação e transparencia entre professores , gestores e responsáveis.Com foco na necessidade de garantia e agilização da notificação aos pais e responsáveis do aluno sobre a sua advertencia e punição; ou em casos mais graves a convocação dos responsáveis (caso o aluno tenha -18) ate a escola para ouvidoria das partes envolvidas e do setor pedagógico.
- O sistema deverá permitir notificações imediatas ,com confirmação de leitura e melhorias em todo o processo que diz respeito as advertencias. Respeitando os diferentes perfis de acesso.
+O projeto visa uma atualização do suap, com o desenvolvimento de um sisteme automatizado para registro das infrações, garantindo a comunicação e transparencia entre professores , gestores e responsáveis. Com foco na necessidade de garantia e agilização da notificação aos pais e responsáveis do aluno sobre a sua suposta infração e punição; ou em casos mais graves a convocação dos responsáveis (caso o aluno tenha -18) ate a escola para ouvidoria das partes envolvidas e da equipe pedagógica.
+ O sistema deverá permitir notificações imediatas ,com confirmação de leitura e melhorias em todo o processo que diz respeito ao registro de infrações. Respeitando os diferentes perfis de acesso.
 # 2. Problema
---> Problemas com  quantidade de advertencias em relação ao aluno no sistema.É preciso automatizar.
+--> Problemas com  quantidade de infrações registradas em relação ao aluno no sistema. É preciso automatizar.
 
---> Demora e muita burocrácia no processo de aviso dos responsáveis, ate a realização da reunião.
+--> Demora, burocrácia, falta de confirmação e comunicação nos processos de aviso .
 
---> Ausencia de uma garantia que os responsáveis receberam o aviso de advertencia do aluno.
+--> Ausência de uma garantia de que os responsáveis estão cientes das reuniões, infrações cometidas pelo aluno , e das possiveis penalidades aplicadas a ele.
 
 ## 2.1 Instrução do problema
 |     |     |
 |---|---|
-|**O problema é**| Ausencia de garantia no aviso do responsável no que diz respeito a notificação de advertencia do aluno; Demora no processo de aviso das partes responsáveis.
-|**Quem afeta** | Coordenação,equipe escolar ,professores.|
-|**O impacto do problema é** |Atraso para resolver as ocorrências; desconhecimento das informações da parte responsável pelo aluno; confusão ; desentendimento.|
-|**Uma solução seria** |Automatizar a quantidade de advertencias no cadastro do Aluno(a); Criação de um sistema automatizado que mande mensagem de forma automatica aos responsáveis sobre a tal advertencia, ou o caso de convocação ate a escola;
+|**O problema é**| Ausência de garantia no aviso do responsável no que diz respeito a notificação de registro de infração contra o aluno; Demora no processo de aviso das partes responsáveis.
+|**Quem afeta** | Coordenação, equipe escolar ,professores.|
+|**O impacto do problema é** |Atraso para resolver as ocorrências; falta de conhecimento das informações da parte do responsável pelo aluno; confusão ; desentendimento.|
+|**Uma solução seria** |Automatizar a quantidade de infrações registradas no cadastro do Aluno(a); Criação de um sistema automatizado que mande mensagem de forma automática aos responsáveis sobre a tal infração, ou o caso de convocação ate a escola;
 ## 2.2  Problemas a serem resolvidos.
 Implementação de aviso automatico para a quantidade de advertencias.
 Implementação de um sistema automatizado garantindo que o  aviso chegue ate os responsáveis,com direito de confirmação de leitura,
@@ -32,20 +32,23 @@ sem demora e burocracia.
 |**Supervisor**|Professor da disciplina de Análise e projeto de sistemas (Mike).|Orientar a equipe desenvolvedora.
 |**Setor pedagógica**|Equipe responsável pela aplicação das medidas disciplinares| Fornece informações a respeito das medidas disciplinares.
 |**Direção geral**|Diretora geral do campus(Samara)|Fornece informações para a continuidade do projeto|
-|**Responsáveis**|Teriam acesso direto as advertencias dos discentes.|Visualizariam as notificações enviadas e marcam como lidas.
-|**Usuarios**|Professores, equipe pedagógica,direção de ensino, direção geral, responsáveis pelo discencente.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
+|**Responsáveis**|Teriam acesso direto as infrações cometidas pelo discente.|Visualizariam as notificações enviadas e marcariam como lidas.
+|**Usuarios**|Professores, equipe pedagógica,direção de ensino, direção geral, responsáveis pelo discencente e aluno.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
 ## 3.2 Usuários
 |     |     |
 |---|---|
 |**Usuário**|**Descrição**|
-|**Professor**| Registra as ocorrências em poucos cliques, que será enviada  aos demais servidores para dar andamento ao processo.|
-|**Coodenador do curso**| Avalia ocorrência (pode dar advertencia oral).Encaminha ocorrencia a equipe pedagogica, acompanha o processo|
-|**Equipe pedagógica**| Recebe ocorrencia , tomando conhecimento e envia para a diretoria de ensino|
-|**Diretoria de ensino**| Recebe ocorrencia e aplica a devida punição (Pode aplicar qualquer tipo de punição)|
+|**Professor**| Registra as ocorrências em poucos cliques, que será enviada  aos servidores e responsáveis para dar andamento ao processo.|
+|**Coodenador do curso**| Avalia infração (pode dar advertencia oral).Que é encaminhada a equipe pedagógica. Acompanha o processo.|
+|**Equipe pedagógica**| Recebe ocorrência da infração , tomando conhecimento.|
+|**Diretoria de ensino**| Recebe ocorrência e aplica a devida punição (Pode aplicar qualquer tipo de punição).|
+|**Aluno**|Tem conhecimento das infrações registradas no seu cadastro.|
+|**Responsável**|Toma ciência das infrações registradas contra o discente.|
+
 # 4. Visão geral do produto.
 ## 4.1 Perspectiva do produto.
 Ser de fácil uso, e rápida gerencia; 
-Estar disponível apenas aos responsáveis, professores e gestão academica;
+Estar disponível  aos responsáveis,aluno, professores e gestão acadêmica;
 Promover a proximidade dos responsáveis a escola , sabendo oque de fato acontece com o discente;
 Ajudar os professores no processo de notificação de ocorrencias;
 
@@ -53,23 +56,24 @@ Ajudar os professores no processo de notificação de ocorrencias;
 |    |     |
 |---|---|
 |**Benefícios para os usuários**|**Recuros de suporte**|
-Registro de advertencias em poucos cliques.Notificação instantânea aos responsaveis.Gerenciamento de relatorios.Confirmação de leitura. Interface simples e intuitiva.| Reduz o tempo e burocracia dos procedimentos manuais, fazendo os processos serem mais rápidos  e eficientes.|
+Registro de advertencias em poucos cliques.Notificação instantânea aos responsáveis e equipe escolar. Gerenciamento de relatorios .Confirmação de leitura. Interface simples e intuitiva.| Reduz o tempo e burocracia dos procedimentos manuais, fazendo os processos serem mais rápidos  e eficientes.|
 
 # 5. Recursos do produto.--> FUNCIONALIDADES.
 |       |        |
 |---|---|
 |**Requisitos**| **Descrição**|
 |**Registro de ocorrencias:**|Padronizada, conectando a ocorrencia direto aos dados do aluno(turma,professor,motivo,data). O sistema deve permitir que o registro seja fácil e rápido.|
-|**Notificar ocorrencia:**|Notificação instantanea para os responsáveis assim que a advertencia é registrada;|Convocação automática dos responsáveis em casos críticos: excesso de advertências ou punições mais graves.
+|**Notificar ocorrencia:**|Notificação instantanea para os responsáveis e equipe escolar ,assim que a advertência é registrada;|Convocação automática dos responsáveis em casos críticos: excesso de advertências ou punições mais graves.
 
 
 
 |     |      |
 |---|---|
 |**Parte interessada**|**Descrição**|
-|**Professores:**| Teriam ajuda no gerenciamento das ocorrencias e garantia de que os responsáveis estão cientes das advertencias.
+|**Professores:**| Teriam ajuda no gerenciamento das ocorrencias e garantia de que os responsáveis e toda a equipe escolar estão cientes das advertencias.
 |**Coordenador**| Arbitrio, autonomia total e conhecimento  dos processos registrados. Gerencia do histórico do aluno em relação as advertencias ->(Funcionalidade restrita).
 |**Responsáveis:**|Conhecimento e proximidade ao comportamento do aluno .Confirmação de leitura da notificação (responsável precisa confirmar recebimento).
+
 
 
 
@@ -80,24 +84,24 @@ Registro de advertencias em poucos cliques.Notificação instantânea aos respon
 ## 6.1 Diagrama de Casos de Uso
 https://drive.google.com/open?id=1we34Z6hW79Qz29bTjU1SZWcIZipQYkW-&usp=drive_copy
 ## 6.2 Fluxo de Casos de Uso
-Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de Ensino e Responsável.
+Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Aluno e Responsável.
 Casos de Uso: Registrar ocorrência de indisciplina, Validar ocorrencia, acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
 
 ## 6.3 Descrição do fluxo
-O professor registra a ocorrência e esta é encaminhada ao coordenador do curso no qual o discente está matriculado.
-O coordenador do curso valida a ocorrência e este é encaminhado para a equipe pedagógica. O coordenador acompanha o andamento do processo.
+O professor registra a ocorrência e esta é encaminhada ao coordenador do curso no qual o discente está matriculado, ao responsável ao discente e a equipe escolar.
+O coordenador do curso valida a ocorrência que chega a equipe pedagógica. O coordenador acompanha o andamento do processo.
 A equipe pedagógica adverte o discente e uma mensagem automática é disparada pelo sistema por meio do WhatsApp para o responsável do discente, caso seja menor de idade.
 A equipe pedagógica então acompanha os processos ativos.
-A ocorrência é levada à diretoria de ensino, que faz a inferência da medida a ser aplicada usando como critério a gravidade da infração e o histórico de infrações do discente, o que inclui o controle de reincidências.
+A ocorrência chega a diretoria de ensino, que faz a inferência da medida a ser aplicada usando como critério a gravidade da infração e o histórico de infrações do discente, o que inclui o controle de reincidências.
 A direção de ensino mantém as advertências.
-O discente ou seus responsáveis podem visualizar o histórico de infrações e visualizar processos nos quais um discente está envolvido.
+O discente ou seus responsáveis podem visualizar o histórico de infrações e visualizar processos nos quais o discente está envolvido.
 # 7. Restrições 
 ## 7.1 Restrições do design
 --> Design limpo, intuitivo, claro nas informações.
 --> Deve ser acessível em dispositivos moveis (Notebooks e Celulares)
 
 ## 7.2 Restrições de segurança
---> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , gestores e responsáveis).
+--> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , equipe escolar e responsáveis).
 --> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
 ## 7.3 Restrições de metodologia(Processos e ferramentas).
