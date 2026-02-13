@@ -1,7 +1,8 @@
 # 1.Escopo do projeto
 **Delimitar as caracteristicas do projeto.Descrever do que se trata . Deixando claro o contexto abordado.**
 
-O projeto visa uma atualização do suap, com o desenvolvimento de um sisteme automatizado para registro das infrações, garantindo a comunicação e transparencia entre professores , gestores e responsáveis. Com foco na necessidade de garantia e agilização da notificação aos pais e responsáveis do aluno sobre a sua suposta infração e punição; ou em casos mais graves a convocação dos responsáveis (caso o aluno tenha -18) ate a escola para ouvidoria das partes envolvidas e da equipe pedagógica.
+O projeto visa uma atualização do suap, com o desenvolvimento de um sistema automatizado para registro das infrações com
+descrição, tipo e evidências. Garantindo a comunicação e transparencia entre professores , equipe escolar, diretoria e responsáveis. Com foco na necessidade de garantia e agilização da notificação aos pais e responsáveis do aluno sobre a sua suposta infração e punição; ou em casos mais graves a convocação dos responsáveis (caso o aluno tenha -18) ate a escola para ouvidoria das partes envolvidas e da equipe pedagógica.
  O sistema deverá permitir notificações imediatas ,com confirmação de leitura e melhorias em todo o processo que diz respeito ao registro de infrações. Respeitando os diferentes perfis de acesso.
 # 2. Problema
 --> Problemas com  quantidade de infrações registradas em relação ao aluno no sistema. É preciso automatizar.
@@ -13,13 +14,14 @@ O projeto visa uma atualização do suap, com o desenvolvimento de um sisteme au
 ## 2.1 Instrução do problema
 |     |     |
 |---|---|
-|**O problema é**| Ausência de garantia no aviso do responsável no que diz respeito a notificação de registro de infração contra o aluno; Demora no processo de aviso das partes responsáveis.
+|**O problema é**|Ocorre excesso de registros de infrações, além da falta de garantia de que os responsáveis sejam devidamente avisados quando há um registro contra o aluno. Também há demora no processo de notificação das partes responsáveis, o que pode atrasar a resolução das ocorrências.|
 |**Quem afeta** | Coordenação, equipe escolar ,professores.|
-|**O impacto do problema é** |Atraso para resolver as ocorrências; falta de conhecimento das informações da parte do responsável pelo aluno; confusão ; desentendimento.|
-|**Uma solução seria** |Automatizar a quantidade de infrações registradas no cadastro do Aluno(a); Criação de um sistema automatizado que mande mensagem de forma automática aos responsáveis sobre a tal infração, ou o caso de convocação ate a escola;
+|**O impacto do problema é** |Atraso para resolver as ocorrências, falta de informações dos responsáveis em relação aos alunos e falhas na comunicação. Isso pode gerar confusão, desentendimentos e dificultar a tomada de decisões.|
+|**Uma solução seria** |Automatizar o controle da quantidade de infrações registradas no cadastro do aluno(a), enviando mensagens automáticas aos responsáveis sobre a infração cometida pelo aluno, bem como realizar a convocação dos pais para comparecer à escola caso o discente seja menor de idade.|
+
 ## 2.2  Problemas a serem resolvidos.
-Implementação de aviso automatico para a quantidade de advertencias.
-Implementação de um sistema automatizado garantindo que o  aviso chegue ate os responsáveis,com direito de confirmação de leitura,
+Implementação de aviso automático conforme a quantidade de advertências.
+Implementação de um sistema automatizado garantindo que o  aviso chegue ate os responsáveis, com direito de confirmação de leitura,
 sem demora e burocracia.
 
 
@@ -28,9 +30,9 @@ sem demora e burocracia.
 |       |       |      |
 |---|---|---|
 |**Nome**|**Descrição**|**Função**|
-|**Equipe de desenvolvimento**| Alunos do Módulo II de Análise e desenvolvimento de sistemas|Modelar o sistema para seu desenvolvimento .
-|**Supervisor**|Professor da disciplina de Análise e projeto de sistemas (Mike).|Orientar a equipe desenvolvedora.
-|**Setor pedagógica**|Equipe responsável pela aplicação das medidas disciplinares| Fornece informações a respeito das medidas disciplinares.
+|**Equipe de desenvolvimento**| Alunos do Módulo II de Análise e desenvolvimento de sistemas| Modelar o sistema para seu desenvolvimento .
+|**Supervisor**|Professor da disciplina de Análise e projeto de sistemas.|Orientar a equipe desenvolvedora.
+|**Equipe pedagógica**|Equipe responsável pela aplicação das medidas disciplinares| Fornece informações a respeito das medidas disciplinares.
 |**Direção geral**|Diretora geral do campus(Samara)|Fornece informações para a continuidade do projeto|
 |**Responsáveis**|Teriam acesso direto as infrações cometidas pelo discente.|Visualizariam as notificações enviadas e marcariam como lidas.
 |**Usuarios**|Professores, equipe pedagógica,direção de ensino, direção geral, responsáveis pelo discencente e aluno.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
@@ -83,6 +85,8 @@ Registro de advertencias em poucos cliques.Notificação instantânea aos respon
 # 6.Casos de uso 
 ## 6.1 Diagrama de Casos de Uso
 https://drive.google.com/open?id=1we34Z6hW79Qz29bTjU1SZWcIZipQYkW-&usp=drive_copy
+<img width="756" height="731" alt="Diagrama de casos de uso 1 drawio" src="https://github.com/user-attachments/assets/4e1b3345-03c5-44b2-b659-523ab20f144f" />
+
 ## 6.2 Fluxo de Casos de Uso
 Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de ensino, Aluno e Responsável.
 Casos de Uso: Registrar ocorrência de indisciplina, Validar ocorrencia , acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
