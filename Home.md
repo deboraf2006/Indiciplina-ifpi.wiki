@@ -21,6 +21,7 @@ descrição, tipo e evidências. Garantindo a comunicação e transparencia entr
 
 ## 2.2  Problemas a serem resolvidos.
 Implementação de aviso automático conforme a quantidade de advertências.
+
 Implementação de um sistema automatizado garantindo que o  aviso chegue ate os responsáveis, com direito de confirmação de leitura,
 sem demora e burocracia.
 
@@ -35,30 +36,37 @@ sem demora e burocracia.
 |**Equipe pedagógica**|Equipe responsável por realiza o acompanhamento e encaminhamento das ocorrências, e pela informação das medidas disciplinares| Fornece informações e acompanha processos disciplinares.
 |**Direção geral**|Diretora geral do campus(Samara)|Responsável pela aplicação das medidas disciplinares|
 |**Responsáveis**|Teriam acesso direto as infrações cometidas pelo discente.| Visualizariam as notificações de infração enviadas e marcariam como lidas.
-|**Usuarios**|Professores, equipe pedagógica,direção de ensino, direção geral, responsáveis pelo discencente e aluno.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
-## 3.2 Usuários
+|**Resumindo usuarios**|Professores, equipe pedagógica, direção geral, responsáveis pelo discencente e aluno.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
+## 3.2 Resumo dos usuários
 |     |     |
 |---|---|
 |**Usuário**|**Descrição**|
-|**Professor**| Registra as ocorrências em poucos cliques, que será enviada  aos servidores e responsáveis para dar andamento ao processo.|
-|**Coodenador do curso**| Avalia infração (pode dar advertencia oral).Que é encaminhada a equipe pedagógica. Acompanha o processo.|
+|**Professor**| Registra as ocorrências em poucos cliques, que será enviada  aos demais servidores e responsáveis para dar andamento ao processo.|
+|**Coordenador do curso**| Avalia infração. Que é encaminhada a equipe pedagógica.|
 |**Equipe pedagógica**| Recebe ocorrência da infração , tomando conhecimento.|
-|**Diretoria de ensino**| Recebe ocorrência e aplica a devida punição (Pode aplicar qualquer tipo de punição).|
-|**Aluno**|Tem conhecimento das infrações registradas no seu cadastro.|
-|**Responsável**|Toma ciência das infrações registradas contra o discente.|
+|**Diretora geral**| Recebe ocorrência e aplica a devida punição (Pode aplicar qualquer tipo de punição).|
+|**Aluno**|Tem conhecimento das infrações registradas no seu cadastro, e pode a marcar como lida.|
+|**Responsável**|Toma ciência das infrações registradas contra o discente, e marca notificação como lida.|
 
 # 4. Visão geral do produto.
 ## 4.1 Perspectiva do produto.
-Ser de fácil uso, e rápida gerencia; 
-Estar disponível  aos responsáveis,aluno, professores e gestão acadêmica;
-Promover a proximidade dos responsáveis a escola , sabendo oque de fato acontece com o discente;
-Ajudar os professores no processo de notificação de ocorrencias;
+O sistema será uma **ferramenta digital de apoio à gestão disciplinar
+intuitiva, de fácil utilização e com gerenciamento ágil, permitindo que os registros e acompanhamentos ocorram de forma rápida e organizada**.
+Estará disponível para alunos, responsáveis, professores, Direção Geral e equipe pedagógica, com acesso controlado às informações conforme o perfil de cada usuário.Com a finalidade de aproximar os responsáveis da escola, possibilitando que acompanhem, em tempo real, notificações e ocorrências relacionadas ao discente, promovendo maior transparência e participação familiar.
+O sistema tambem visa otimizar o trabalho dos professores, facilitando e padronizando o registro de ocorrências
 
 ## 4.2 Resumo dos recursos.
 |    |     |
 |---|---|
 |**Benefícios para os usuários**|**Recuros de suporte**|
-Registro de advertencias em poucos cliques.Notificação instantânea aos responsáveis e equipe escolar. Gerenciamento de relatorios .Confirmação de leitura. Interface simples e intuitiva.| Reduz o tempo e burocracia dos procedimentos manuais, fazendo os processos serem mais rápidos  e eficientes.|
+ Redução do tempo e da burocracia nos procedimentos disciplinares.
+Maior transparência na comunicação entre escola e responsáveis.
+Acompanhamento em tempo real das ocorrências.
+Maior organização e controle das informações.Registro de advertências em poucos cliques.
+|Notificação instantânea aos responsáveis e equipe escolar.
+Confirmação de leitura das notificações.
+Controle de acesso por perfis de usuário.
+Interface simples e intuitiva.|
 
 # 5. Recursos do produto.--> FUNCIONALIDADES.
 |       |        |
@@ -84,8 +92,10 @@ Registro de advertencias em poucos cliques.Notificação instantânea aos respon
 
 # 6.Casos de uso 
 ## 6.1 Diagrama de Casos de Uso
-https://drive.google.com/open?id=1we34Z6hW79Qz29bTjU1SZWcIZipQYkW-&usp=drive_copy
-<img width="756" height="731" alt="Diagrama de casos de uso 1 drawio" src="https://github.com/user-attachments/assets/4e1b3345-03c5-44b2-b659-523ab20f144f" />
+<img width="656" height="691" alt="Diagrama de Casos de uso 1 drawio" src="https://github.com/user-attachments/assets/b1154112-c963-415f-b719-6cb4a8f964b4" />
+
+
+
 
 ## 6.2 Fluxo de Casos de Uso
 Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de ensino, Aluno e Responsável.
@@ -109,4 +119,4 @@ O discente ou seus responsáveis podem visualizar o histórico de infrações e 
 --> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
 ## 7.3 Restrições de metodologia(Processos e ferramentas).
-A metologia deve seguir restrições como:controle de acesso por perfis, padronização, segurança, rastreabilidade e seguir corretamente o regulamento da instituição.
+A metologia deve seguir restrições: controle de acesso baseado em perfis de usuário, padronização dos processos, garantia de segurança da informação, rastreabilidade das ações realizadas no sistema e conformidade com o regulamento institucional.Além disso, o projeto consiste em uma atualização da plataforma SUAP, desenvolvida em Python com o framework Django, devendo portanto respeitar a arquitetura já existente, seus padrões de desenvolvimento, estrutura de banco de dados e diretrizes tecnológicas previamente estabelecidas pela instituição.
