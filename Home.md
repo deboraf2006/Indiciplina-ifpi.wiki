@@ -32,9 +32,9 @@ sem demora e burocracia.
 |**Nome**|**Descrição**|**Função**|
 |**Equipe de desenvolvimento**| Alunos do Módulo II de Análise e desenvolvimento de sistemas| Modelar o sistema para seu desenvolvimento .
 |**Supervisor**|Professor da disciplina de Análise e projeto de sistemas.|Orientar a equipe desenvolvedora.
-|**Equipe pedagógica**|Equipe responsável pela aplicação das medidas disciplinares| Fornece informações a respeito das medidas disciplinares.
-|**Direção geral**|Diretora geral do campus(Samara)|Fornece informações para a continuidade do projeto|
-|**Responsáveis**|Teriam acesso direto as infrações cometidas pelo discente.|Visualizariam as notificações enviadas e marcariam como lidas.
+|**Equipe pedagógica**|Equipe responsável por realiza o acompanhamento e encaminhamento das ocorrências, e pela informação das medidas disciplinares| Fornece informações e acompanha processos disciplinares.
+|**Direção geral**|Diretora geral do campus(Samara)|Responsável pela aplicação das medidas disciplinares|
+|**Responsáveis**|Teriam acesso direto as infrações cometidas pelo discente.| Visualizariam as notificações de infração enviadas e marcariam como lidas.
 |**Usuarios**|Professores, equipe pedagógica,direção de ensino, direção geral, responsáveis pelo discencente e aluno.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
 ## 3.2 Usuários
 |     |     |
