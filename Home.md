@@ -58,16 +58,12 @@ O sistema tambem visa otimizar o trabalho dos professores, facilitando e padroni
 ## 4.2 Resumo dos recursos.
 |    |     |
 |---|---|
-|**Benefícios para os usuários**|**Recuros de suporte**|
- Redução do tempo e da burocracia nos procedimentos disciplinares.
-Maior transparência na comunicação entre escola e responsáveis.
-Acompanhamento em tempo real das ocorrências.
-Maior organização e controle das informações.Registro de advertências em poucos cliques.
-|Notificação instantânea aos responsáveis e equipe escolar.
-Confirmação de leitura das notificações.
-Controle de acesso por perfis de usuário.
-Interface simples e intuitiva.|
-
+|**Benefícios para os usuários**|**Recursos de suporte**|
+| Redução da burocracia      | Registro de advertências em poucos cliques |
+| Comunicação mais rápida    | Notificação instantânea |
+| Acompanhamento em tempo real | Confirmação de leitura |
+| Maior segurança            | Controle de acesso por perfis |
+| Facilidade de uso          | Interface simples e intuitiva |
 # 5. Recursos do produto.--> FUNCIONALIDADES.
 |       |        |
 |---|---|
