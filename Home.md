@@ -82,11 +82,12 @@ O sistema tambem visa otimizar o trabalho dos professores, facilitando e padroni
 
 ## 6.2 Fluxo de Casos de Uso
 Ator Servidor representa: Professor, Coordenador de Curso, Equipe Pedagógica, Diretoria.
+
 Ator Usuário representa: Aluno e Responsável.
-Casos de Uso: Registrar ocorrência de infração, Validar infração, acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, visualizar histórico de infrações.
+Casos de Uso: Registrar infração, Validar infração, acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, visualizar histórico de infrações.
 
 ## 6.3 Descrição do fluxo
-O professor registra a ocorrência no sistema.
+O professor registra a infração no sistema.
 Essa ocorrência é encaminhada ao coordenador do curso em que o discente está matriculado, que faz a validação.
 
 Após a validação, o aluno e o responsável são notificados, juntamente com a equipe escolar.
@@ -101,13 +102,39 @@ Após a definição e aplicação da penalidade, o responsável é notificado no
 # 7. Restrições 
 ## 7.1 Restrições do design
 --> Design limpo, intuitivo, claro nas informações.
---> Deve ser acessível em dispositivos moveis (Notebooks e Celulares)
+
+--> A interface deve ser responsiva, permitindo o acesso em dispositivos moveis (Notebooks e Celulares)
 
 ## 7.2 Restrições de segurança
---> Deve ser acessado por login e senha, com diferentes tipos de permissão (Para diferentes tipos de visão) para professores , equipe escolar e responsáveis).
+--> Deve ser acessado por login e senha, com diferentes tipos de permissão para diferentes tipos de visão (Professores e etc) .
+
 --> Notificação de alerta assim que um dispositivo acessar o sistema , notificando o tipo de dispositivo e o registro das atividades feitas por ele.
 
 ## 7.3 Restrições de metodologia(Processos e ferramentas).
 A metologia deve seguir restrições: controle de acesso baseado em perfis de usuário, padronização dos processos, garantia de segurança da informação, rastreabilidade das ações realizadas no sistema e conformidade com o regulamento institucional.Além disso, o projeto consiste em uma atualização da plataforma SUAP, desenvolvida em Python com o framework Django, devendo portanto respeitar a arquitetura já existente, seus padrões de desenvolvimento, estrutura de banco de dados e diretrizes tecnológicas previamente estabelecidas pela instituição.
 
 ## 8. Fluxo do processo
+O processo inicia quando o professor registra uma ocorrência no sistema, preenchendo as informações necessárias como aluno, turma, data, motivo e descrição da infração.
+
+Após o registro, a ocorrência é encaminhada automaticamente ao coordenador do curso ao qual o discente está vinculado. O coordenador realiza a validação da infração, analisando as informações registradas.
+
+Uma vez validada, o sistema envia notificação ao aluno e ao responsável, informando que uma infração foi registrada. Ao mesmo tempo, a equipe escolar também é notificada para acompanhamento.
+
+A equipe pedagógica toma ciência da ocorrência e passa a acompanhar o andamento do processo disciplinar, especialmente nos casos que exigem maior atenção.
+
+Em seguida, a ocorrência é encaminhada à Direção de Ensino, que analisa o caso considerando:
+
+A gravidade da infração
+
+O histórico disciplinar do aluno
+
+A existência de reincidências
+
+Com base nesses critérios, a Direção define e aplica a medida disciplinar adequada, registrando oficialmente a penalidade no sistema.
+
+Após a aplicação da penalidade, o responsável é notificado novamente, sendo informado sobre a medida adotada.
+
+Dependendo da gravidade da situação, o responsável poderá ser convocado para comparecer à escola para reunião ou esclarecimentos.
+
+O sistema mantém o registro completo das infrações e penalidades aplicadas, permitindo o acompanhamento contínuo dos processos ativos e do histórico disciplinar do discente.
+
