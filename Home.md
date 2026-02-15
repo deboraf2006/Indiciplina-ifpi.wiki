@@ -27,24 +27,26 @@ sem demora e burocracia.
 
 
 # 3. Descrição da parte interessada e do Usuário.
-## 3.1 Partes interessadas
+## 3.1 Resumo das partes interessadas
 |       |       |      |
 |---|---|---|
 |**Nome**|**Descrição**|**Função**|
-|**Equipe de desenvolvimento**| Alunos do Módulo II de Análise e desenvolvimento de sistemas| Modelar o sistema para seu desenvolvimento .
-|**Supervisor**|Professor da disciplina de Análise e projeto de sistemas.|Orientar a equipe desenvolvedora.
-|**Equipe pedagógica**|Equipe responsável por realiza o acompanhamento e encaminhamento das ocorrências, e pela informação das medidas disciplinares| Fornece informações e acompanha processos disciplinares.
-|**Direção geral**|Diretora geral do campus(Samara)|Responsável pela aplicação das medidas disciplinares|
-|**Responsáveis**|Teriam acesso direto as infrações cometidas pelo discente.| Visualizariam as notificações de infração enviadas e marcariam como lidas.
-|**Resumindo usuarios**|Professores, equipe pedagógica, direção geral, responsáveis pelo discencente e aluno.|Utilização do sistema para agilizar os processos de disciplina, aplicação de punições ,melhor  comunicação com os responsáveis, conhecimento de todos os processos ativos.
-## 3.2 Resumo dos usuários
+|**Equipe de desenvolvimento**| Alunos do Módulo II de Análise e desenvolvimento de sistemas| Modelar e estruturar o sistema para seu desenvolvimento .
+|**Supervisor**|Professor da disciplina de Análise e projeto de sistemas.| Orientar a equipe desenvolvedora.
+|**Servidor(Equipe escolar)**|Representa todos os funcionários da instituição como: Professores, coordenador, equipe pedagógica e direção).| Registra infrações, analisa ocorrências, aplica penalidades, acompanha processos disciplinares e visualiza o histórico de infrações.
+|**Usuário(Responsável/Aluno)**|Representa o responsável legal e o aluno vinculado.| Visualizar notificações de infração tomando ciência, confirma leitura da notificação e acompanha o histórico de ocorrências.|
+
+## 3.2 Resumo dos servidores e usuários 
 |     |     |
 |---|---|
-|**Usuário**|**Descrição**|
-|**Professor**| Registra as ocorrências em poucos cliques, que será enviada  aos demais servidores e responsáveis para dar andamento ao processo.|
-|**Coordenador do curso**| Avalia infração. Que é encaminhada a equipe pedagógica.|
-|**Equipe pedagógica**| Recebe ocorrência da infração , tomando conhecimento.|
+|**SERVIDORES**|**DESCRIÇÃO**|
+|**Professor**| Registra as advertencias em poucos cliques, que será enviada  aos demais servidores e responsáveis para dar andamento ao processo.|
+|**Coordenador do curso**| Avalia infração registrada e encaminhada a equipe pedagógica.|
+|**Equipe pedagógica**| Recebe ocorrência da infração , tomando conhecimento do caso e acompanha processo disciplinar.|
 |**Diretora geral**| Recebe ocorrência e aplica a devida punição (Pode aplicar qualquer tipo de punição).|
+|     |      |
+|---|---|---|
+|**USUÁRIOS**|**DESCRIÇÃO**|
 |**Aluno**|Tem conhecimento das infrações registradas no seu cadastro, e pode a marcar como lida.|
 |**Responsável**|Toma ciência das infrações registradas contra o discente, e marca notificação como lida.|
 
@@ -52,14 +54,14 @@ sem demora e burocracia.
 ## 4.1 Perspectiva do produto.
 O sistema será uma **ferramenta digital de apoio à gestão disciplinar
 intuitiva, de fácil utilização e com gerenciamento ágil, permitindo que os registros e acompanhamentos ocorram de forma rápida e organizada**.
-Estará disponível para alunos, responsáveis, professores, Direção Geral e equipe pedagógica, com acesso controlado às informações conforme o perfil de cada usuário.Com a finalidade de aproximar os responsáveis da escola, possibilitando que acompanhem, em tempo real, notificações e ocorrências relacionadas ao discente, promovendo maior transparência e participação familiar.
-O sistema tambem visa otimizar o trabalho dos professores, facilitando e padronizando o registro de ocorrências
+Estará disponível para Usuários (alunos, responsáveis) e Servidores (professores, coordenadores, Direção Geral e equipe pedagógica), com acesso controlado às informações conforme o perfil de cada usuário que tentar acessar o sistema. Com a finalidade de aproximar os responsáveis da escola, possibilitando que acompanhem, em tempo real, notificações e ocorrências relacionadas ao discente, promovendo maior transparência e participação familiar.
+O sistema tambem visa otimizar o trabalho dos professores, facilitando e padronizando o registro de infrações.
 
 ## 4.2 Resumo dos recursos.
 |    |     |
 |---|---|
 |**Benefícios para os usuários**|**Recursos de suporte**|
-| Redução da burocracia      | Registro de advertências em poucos cliques |
+| Redução da burocracia      | Registro de infrações em poucos cliques |
 | Comunicação mais rápida    | Notificação instantânea |
 | Acompanhamento em tempo real | Confirmação de leitura |
 | Maior segurança            | Controle de acesso por perfis |
@@ -68,43 +70,34 @@ O sistema tambem visa otimizar o trabalho dos professores, facilitando e padroni
 |       |        |
 |---|---|
 |**Requisitos**| **Descrição**|
-|**Registro de ocorrencias:**|Padronizada, conectando a ocorrencia direto aos dados do aluno(turma,professor,motivo,data). O sistema deve permitir que o registro seja fácil e rápido.|
-|**Notificar ocorrencia:**|Notificação instantanea para os responsáveis e equipe escolar ,assim que a advertência é registrada;|Convocação automática dos responsáveis em casos críticos: excesso de advertências ou punições mais graves.
-
-
-
-|     |      |
-|---|---|
-|**Parte interessada**|**Descrição**|
-|**Professores:**| Teriam ajuda no gerenciamento das ocorrencias e garantia de que os responsáveis e toda a equipe escolar estão cientes das advertencias.
-|**Coordenador**| Arbitrio, autonomia total e conhecimento  dos processos registrados. Gerencia do histórico do aluno em relação as advertencias ->(Funcionalidade restrita).
-|**Responsáveis:**|Conhecimento e proximidade ao comportamento do aluno .Confirmação de leitura da notificação (responsável precisa confirmar recebimento).
-
-
-
-
-
-
+|**Registro de infrações:**|Padronizada, conectando o registro da infração direto aos dados do aluno(turma ,professor, motivo, data). O sistema deve permitir que o registro seja fácil e rápido.|
+|**Notificar infração:**|Notificação instantanea para os responsáveis e equipe escolar ,assim que a advertência é registrada;|Convocação automática dos responsáveis em casos críticos: excesso de advertências ou punições mais graves.|
+|**Confirmação de leitura**|O sistema deve permitir que o responsável confirme o recebimento da notificação.|
+|**Visualização de Histórico**|O sistema deve permitir a consulta do histórico de infrações do aluno.|
 
 # 6.Casos de uso 
 ## 6.1 Diagrama de Casos de Uso
-<img width="656" height="691" alt="Diagrama de Casos de uso 1 drawio" src="https://github.com/user-attachments/assets/b1154112-c963-415f-b719-6cb4a8f964b4" />
 
-
-
+<img width="703" height="556" alt="Diagrama de Casos de uso 2 drawio" src="https://github.com/user-attachments/assets/4969e59d-c40b-4f1d-a3b9-d42edebc041c" />
 
 ## 6.2 Fluxo de Casos de Uso
-Atores: Professor, Coordenador de Curso, Equipe Pedagógica, Diretora de ensino, Aluno e Responsável.
-Casos de Uso: Registrar ocorrência de indisciplina, Validar ocorrencia , acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, manter advertências, visualizar histórico e visualizar processos nos quais um discente está envolvido.
+Ator Servidor representa: Professor, Coordenador de Curso, Equipe Pedagógica, Diretoria.
+Ator Usuário representa: Aluno e Responsável.
+Casos de Uso: Registrar ocorrência de infração, Validar infração, acompanhar andamento do processo, visualizar processos ativos, aplicar penalidade, visualizar histórico de infrações.
 
 ## 6.3 Descrição do fluxo
-O professor registra a ocorrência e esta é encaminhada ao coordenador do curso no qual o discente está matriculado, ao responsável ao discente e a equipe escolar.
-O coordenador do curso valida a ocorrência que chega a equipe pedagógica. O coordenador acompanha o andamento do processo.
-O sistema informa o discente e uma mensagem automática é disparada pelo sistema por meio do WhatsApp para o responsável do discente, caso seja menor de idade.
-A equipe pedagógica então acompanha os processos ativos.
-A ocorrência chega a diretoria de ensino, que faz a inferência da medida a ser aplicada usando como critério a gravidade da infração e o histórico de infrações do discente, o que inclui o controle de reincidências.
-A direção de ensino mantém as advertências.
-O discente ou seus responsáveis podem visualizar o histórico de infrações e visualizar processos nos quais o discente está envolvido.
+O professor registra a ocorrência no sistema.
+Essa ocorrência é encaminhada ao coordenador do curso em que o discente está matriculado, que faz a validação.
+
+Após a validação, o aluno e o responsável são notificados, juntamente com a equipe escolar.
+
+A equipe pedagógica toma conhecimento da ocorrência e acompanha o andamento dos processos ativos.
+
+Em seguida, a ocorrência é encaminhada à Direção, que define a medida disciplinar a ser aplicada. Para isso, considera a gravidade da infração, o histórico do discente e possíveis reincidências.
+
+Após a definição e aplicação da penalidade, o responsável é notificado novamente informando a medida adotada. Dependendo da gravidade da infração e da situação do aluno, o responsável poderá ser convocado para comparecer à escola.
+
+
 # 7. Restrições 
 ## 7.1 Restrições do design
 --> Design limpo, intuitivo, claro nas informações.
@@ -116,3 +109,5 @@ O discente ou seus responsáveis podem visualizar o histórico de infrações e 
 
 ## 7.3 Restrições de metodologia(Processos e ferramentas).
 A metologia deve seguir restrições: controle de acesso baseado em perfis de usuário, padronização dos processos, garantia de segurança da informação, rastreabilidade das ações realizadas no sistema e conformidade com o regulamento institucional.Além disso, o projeto consiste em uma atualização da plataforma SUAP, desenvolvida em Python com o framework Django, devendo portanto respeitar a arquitetura já existente, seus padrões de desenvolvimento, estrutura de banco de dados e diretrizes tecnológicas previamente estabelecidas pela instituição.
+
+## 8. Fluxo do processo
